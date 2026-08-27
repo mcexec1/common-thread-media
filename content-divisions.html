@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What We Make — Common Thread Media</title>
+<meta name="description" content="Common Thread Media produces original content across documentary, culture, music, and narrative formats — built to expand into film and television.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="index.html" class="wordmark">
+      <img src="assets/logo.png" alt="Common Thread Media">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">MENU</button>
+    <nav class="primary" id="primaryNav">
+      <a href="index.html">Home</a>
+      <a href="content-divisions.html" class="active">What We Make</a>
+      <a href="vision.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding-top:64px;">
+  <div class="wrap">
+    <div class="eyebrow-label">What We Make</div>
+    <h1 style="font-size:clamp(34px,5vw,54px); margin-top:14px; max-width:20ch;">Original content, built across every format.</h1>
+    <p class="lede" style="margin-top:22px;">Common Thread Media develops and produces original work across documentary storytelling, culture, music, and narrative content — with every project built to grow from digital into film and television.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="slate">
+
+      <div class="slate-row">
+        <div class="reel">01</div>
+        <h3>Documentary &amp; History</h3>
+        <div class="status live">In Production</div>
+      </div>
+
+      <div class="slate-row">
+        <div class="reel">02</div>
+        <h3>Culture &amp; Lifestyle</h3>
+        <div class="status live">In Production</div>
+      </div>
+
+      <div class="slate-row">
+        <div class="reel">03</div>
+        <h3>Music &amp; Sound</h3>
+        <div class="status live">In Production</div>
+      </div>
+
+      <div class="slate-row">
+        <div class="reel">04</div>
+        <h3>Narrative &amp; Scripted</h3>
+        <div class="status">In Development</div>
+      </div>
+
+    </div>
+    <p class="slate-note">Every project is built the same way — real research, real production, and a story worth telling — regardless of format.</p>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Learn what drives everything we make.</h2>
+    <a href="vision.html" class="btn">Our Story</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap bar">
+    <div class="fine">© 2026 Common Thread Media. A Common Thread Holdings Co. company.</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="content-divisions.html">What We Make</a>
+      <a href="vision.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>

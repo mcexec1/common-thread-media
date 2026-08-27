@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Common Thread Media — A Media Company</title>
+<meta name="description" content="Common Thread Media is a media company building original storytelling across platforms — starting in digital, built to expand into film and television.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="index.html" class="wordmark">
+      <img src="assets/logo.png" alt="Common Thread Media">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">MENU</button>
+    <nav class="primary" id="primaryNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="content-divisions.html">What We Make</a>
+      <a href="vision.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="title-card">
+  <span class="frame-corner tl"></span>
+  <span class="frame-corner tr"></span>
+  <span class="frame-corner bl"></span>
+  <span class="frame-corner br"></span>
+  <div class="eyebrow">A Common Thread Holdings Company</div>
+  <h1>Stories start on a screen.<br>We're building the studio around them.</h1>
+  <p class="tagline">Common Thread Media is a media company — not a channel, not a network. We're building original storytelling that starts in digital and is built to expand into film, television, and beyond.</p>
+  <div class="tc-readout timecode">00:00:00:01 — REC</div>
+</section>
+
+<hr class="thread">
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-label">The Thesis</div>
+        <h2>Digital is the proving ground, not the ceiling.</h2>
+      </div>
+    </div>
+    <p class="lede">Every major media company started somewhere smaller than where it ended up. We're starting in digital because it's fast, it's honest — the audience tells you immediately what's working — and it lets us build a real production discipline before we scale it. What we're proving out now in digital originals is the foundation for everything this company becomes.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow-label">What Defines Us</div>
+        <h2>Four things this company is built on</h2>
+      </div>
+    </div>
+    <div class="grid-2" style="row-gap:44px;">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>Original storytelling</h3>
+        <p>Every production starts with a story worth telling, not a trend worth chasing. That discipline is the same whether the output is a ten-minute video or a feature.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>Culture &amp; history at the center</h3>
+        <p>Our earliest work is rooted in Black history, culture, and untold stories — the throughline that carries across every format we grow into.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Production discipline</h3>
+        <p>A real pipeline behind every release — research, scripting, production, review — built to hold up at a bigger scale, not just a bigger budget.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">04</div>
+        <h3>Built to expand</h3>
+        <p>Digital originals today. Film and television are the destination, not a someday idea — the company is structured with that expansion in mind from day one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2>See what's currently in production.</h2>
+    <a href="content-divisions.html" class="btn">What We Make</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap bar">
+    <div class="fine">© 2026 Common Thread Media. A Common Thread Holdings Co. company.</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="content-divisions.html">What We Make</a>
+      <a href="vision.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Common Thread Media</title>
+<meta name="description" content="Get in touch with Common Thread Media.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="index.html" class="wordmark">
+      <img src="assets/logo.png" alt="Common Thread Media">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">MENU</button>
+    <nav class="primary" id="primaryNav">
+      <a href="index.html">Home</a>
+      <a href="content-divisions.html">What We Make</a>
+      <a href="vision.html">Our Story</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding-top:64px;">
+  <div class="wrap">
+    <div class="eyebrow-label">Contact</div>
+    <h1 style="font-size:clamp(34px,5vw,54px); margin-top:14px; max-width:16ch;">Let's talk.</h1>
+    <p class="lede" style="margin-top:22px;">Partnerships, press, or general inquiries — reach out below.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap contact-grid">
+    <form>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+      </div>
+      <div class="field">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject">
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message"></textarea>
+      </div>
+      <button type="submit" class="btn" style="border:1px solid var(--gold); background:none; cursor:pointer;">Send Message</button>
+    </form>
+
+    <dl class="contact-info">
+      <dt>General Inquiries</dt>
+      <dd>media@commonthreadholdings.com</dd>
+      <dt>Partnerships &amp; Business Development</dt>
+      <dd>partnerships@commonthreadholdings.com</dd>
+      <dt>Company</dt>
+      <dd>A Common Thread Holdings Co. company</dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap bar">
+    <div class="fine">© 2026 Common Thread Media. A Common Thread Holdings Co. company.</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="content-divisions.html">What We Make</a>
+      <a href="vision.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>
